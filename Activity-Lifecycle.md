@@ -1,7 +1,7 @@
 Pointers:
 * Activity defines the user interface.
 * There are events associated with app usage, when interacts with activity.
-* We can override these events.
+* We can override these events(class: `AppCompatActivity`).
 * When an app is opened
    * onCreate() 
    * onStart()
