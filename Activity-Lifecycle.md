@@ -17,3 +17,10 @@ Pointers:
    * onRestart()
    * onStart()
    * onResume()
+
+* details:
+   * create --> When activity is created.
+   * resume --> When activity is visible + user can interact.
+   * pause  --> When activity is visible + user can not interact.
+   * stop --> When activity is hidden.
+   * destroy --> When activity is destroyed.
