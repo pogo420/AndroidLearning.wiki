@@ -4,10 +4,13 @@ Pointers:
 * We define the layout using
     * ` xml` during compile time.
     * Java programs in runtime.
-
-Constraint layout: position as per you choice.
-Linear layout: horizontal/vertical adding of elements.
-List layout: list of scroll-able items (Uses Adapter classes)
-Grid layout: 2D scroll-able grid items  (Uses `ListAdapter` class)
-Recycler View:
-WIP
+* `db` 
+   * dp is density independent pixel is unit of measure of shapes.
+   * It enables same physical size irrespective of device size.
+   * Touch targets must be at least 48 dbs tall and wide.
+   
+* TextView:
+   * `layout_width` and `layout_height` can be set to `wrap_content`, which implies dynamic fit with change in text length.
+   * For fonts we use unit called `sp` or scale independent pixel.
+* ImageView:
+   * For image fields.  
