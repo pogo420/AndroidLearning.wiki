@@ -12,7 +12,18 @@ Pointers:
 * TextView:
    * `layout_width` and `layout_height` can be set to `wrap_content`, which implies dynamic fit with change in text length.
    * For fonts we use unit called `sp` or scale independent pixel.
+
 * ImageView:
    * For image fields.  
    * Image should be in drawable directory.
    * centreCrop is good scale type for images. Its for edge to edge look, full bleed images.
+
+* ViewGroups:
+   * They contain children views.
+   * Define app screen or UI.
+   * Also called parent view.
+   * Types: 
+       * Linear Layout: As vertical column or horizontal rows
+       * Relative Layout: Position views relative to parent or relative to children.
+        
+  
