@@ -14,3 +14,5 @@ Pointers:
    * For fonts we use unit called `sp` or scale independent pixel.
 * ImageView:
    * For image fields.  
+   * Image should be in drawable directory.
+   * centreCrop is good scale type for images. Its for edge to edge look, full bleed images.
