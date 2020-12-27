@@ -25,5 +25,6 @@ Pointers:
    * Types: 
        * Linear Layout: As vertical column or horizontal rows
        * Relative Layout: Position views relative to parent or relative to children.
-        
+   * LayoutWeight -> Helps to spread views with a proportion.
+       
   
