@@ -25,6 +25,15 @@ Pointers:
    * Types: 
        * Linear Layout: As vertical column or horizontal rows
        * Relative Layout: Position views relative to parent or relative to children.
-   * LayoutWeight -> Helps to spread views with a proportion.
+   * LayoutWeight -> Helps to spread views with a proportion. Perfect for changing screen size.
+   * Relative Layout:
+      * Relative to parent: play with boolean _alignParentTop, alignParentBottom, alignParentRight, alignParentLeft_.
+      * By default above parameters are false.
+      * Relative to sibling is also possible, we define sibling position based on the id of view.
+   * Padding and Margin:
+      * Padding is handled by the view on which we are applying.
+      * Margin is handled by the parent of the view on which we are applying.
+
+
        
   
