@@ -4,6 +4,7 @@ Pointers:
 * We define the layout using
     * ` xml` during compile time.
     * Java programs in runtime.
+* We set the content layout xml in `onCreate()` method, Using `setContentView(R.layout.userinput_test);`
 * `db` 
    * dp is density independent pixel is unit of measure of shapes.
    * It enables same physical size irrespective of device size.
