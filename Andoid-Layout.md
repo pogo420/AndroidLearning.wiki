@@ -33,7 +33,8 @@ Pointers:
    * Padding and Margin:
       * Padding is handled by the view on which we are applying.
       * Margin is handled by the parent of the view on which we are applying.
-
-
+   * Overlapping Views:
+      * Sequence of views in layout xml is important.
+      * Views are drawn in screen based on the sequence of views in layout xml
        
   
