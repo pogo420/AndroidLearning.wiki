@@ -4,3 +4,5 @@ Pointers:
    * _R.id.id_name_
    * _R.layout.file_name_ 
    * _R.drawable.images_
+* `values` folder under `res` contains _strings.xml_.
+* We can define string values in _strings.xml_ and reference then using @string/name
