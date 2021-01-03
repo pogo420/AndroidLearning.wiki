@@ -11,3 +11,6 @@ Pointers:
 * We can group styles and reuse them, it reduces repetition.
    * styles.xml file in res->values can contain this.
    * Reference [link](https://developer.android.com/guide/topics/ui/look-and-feel/themes)
+
+* Theme is activity specific but a style is view specific.
+* PS. An activity contains multiple views.
