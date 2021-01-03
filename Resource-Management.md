@@ -8,3 +8,6 @@ Pointers:
 * We can define string values in _strings.xml_ and reference then using 
     * @string/resource_name in xml.
     * R.string.resource_name in java.
+* We can group styles and reuse them, it reduces repetition.
+   * styles.xml file in res->values can contain this.
+   * Reference [link](https://developer.android.com/guide/topics/ui/look-and-feel/themes)
