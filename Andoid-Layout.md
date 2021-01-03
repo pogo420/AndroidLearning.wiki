@@ -1,6 +1,7 @@
 Pointers:
 * Activity is superset and layout is the subset.
 * We define the actual position of app objects in layout.
+* Layout objects cheat [sheet](https://drive.google.com/file/d/1ir6fSePt7FI4XA4_CIQ8KZFkE6rCORrR/view?usp=sharing).
 * We define the layout using
     * ` xml` during compile time.
     * Java programs in runtime.
