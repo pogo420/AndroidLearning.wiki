@@ -39,4 +39,4 @@ Pointers:
       * Sequence of views in layout xml is important.
       * Views are drawn in screen based on the sequence of views in layout xml
        
-  
+* **OnClick** event is available for all Views.
