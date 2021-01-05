@@ -10,6 +10,10 @@ Pointers:
    * dp is density independent pixel is unit of measure of shapes.
    * It enables same physical size irrespective of device size.
    * Touch targets must be at least 48 dbs tall and wide.
+
+* AndroidManifest:
+  * Has high level attributes like project theme and SDK levels.
+  * Activity attributes like labels, theme, etc.
    
 * TextView:
    * `layout_width` and `layout_height` can be set to `wrap_content`, which implies dynamic fit with change in text length.
