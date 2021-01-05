@@ -15,4 +15,3 @@ Pointers:
 * Explicit intent:
    * Never use a explicit intent to open 3rd party app.
    * For explicit intent we send data, context and component(class/ activity that will handle).
-   * 
