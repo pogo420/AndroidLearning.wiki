@@ -8,7 +8,7 @@ Pointers:
 * To use it for custom views, we need to create custom ArrayAdapter class.
 * Following steps are needed:
    * Create a ListView layout, it will be the parent to add views.
-   * Create layout for each items.
+   * Create layout for items(Assuming same for all items).
    * Create a class and extent ArrayAdapter class.
    * In the constructor of super(ArrayAdapter): send the context and List of items to show(ArrayList).
    * getView() method of custom adapter is called for every items to show in screen.
