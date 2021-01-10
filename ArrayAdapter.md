@@ -14,4 +14,4 @@ Pointers:
    * getView() method of custom adapter is called for every items to show in screen.
    * Position info and item view of ListView will be send to getView(). Use that info to sent the item view.
    * In the parent list view add the adapter.
-   * Check the code examples for details.
+   * Check the code [examples](https://github.com/pogo420/AndroidLearning/blob/main/app/src/main/java/com/example/androidlearning/WordsAdapter.java) for details.
