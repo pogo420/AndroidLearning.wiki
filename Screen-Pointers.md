@@ -14,5 +14,7 @@ Pointers:
 
 * Providing different sizes helps in avoiding blurry, distorted images. 
 * It also helps in reducing compute on image processing.
-
- 
+* For best performance we need to give multiple version of an image in different folders keeping name same.
+* folder example: drawable-hdpi 
+* We need to reference like `R.drawable.image_name`. **Android will select appropriate size for us.** 
+* As all version of image has same name(different folder), we only name it in code and rest is done by Android.
