@@ -1,4 +1,7 @@
 Pointers:
+
+![](https://developer.android.com/guide/components/images/activity_lifecycle.png)
+
 * Activity defines the user interface.
 * There are events associated with app usage, when interacts with activity.
 * We can override these events(class: `AppCompatActivity`).
