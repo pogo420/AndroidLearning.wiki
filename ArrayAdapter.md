@@ -7,12 +7,13 @@ Pointers:
 * `ArrayAdapter` class only supports TextView as items by default. 
 * To use it for custom views, we need to create custom ArrayAdapter class.
 * Following steps are needed:
-   * Create a `ListView` layout, it will be the parent to add views.
-   * Create layout for items(Assuming same for all items).
+   * Create a `ListView` layout, it will be the parent to add views.(L1)
+   * Create layout for items(Assuming same for all items).(L2)
    * Create a class and extent `ArrayAdapter` class.
    * In the constructor of super(`ArrayAdapter`): send the context and List of items to show(`ArrayList`).
    * `getView()` method of custom adapter is called for every items to show  that view in screen.
-   * Position info and item view of ListView will be send to getView(). Use that info to set the item view with data.'
+   * Inside `getView()` we inflate the view with L2 if view is not reused(newly created).
+   * Position info and item view of ListView will be send to getView(). Use that info to set the item view(L2) with data.'
    * In Custom `ArrayAdapter` only view of item is used as referenced.
-   * In the parent list view add the adapter.
+   * In the parent list view(L1) add the adapter.
    * Check the code [examples](https://github.com/pogo420/AndroidLearning/blob/main/app/src/main/java/com/example/androidlearning/WordsAdapter.java) for details.
