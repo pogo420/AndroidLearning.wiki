@@ -14,6 +14,6 @@ Pointers:
    * `getView()` method of custom adapter is called for every items to show  that view in screen.
    * Inside `getView()` we inflate the view with L2 if view is not reused(newly created).
    * Position info and item view of ListView will be send to getView(). Use that info to set the item view(L2) with data.'
-   * In Custom `ArrayAdapter` only view of item is used as referenced.
+   * In Custom `ArrayAdapter` only view of item(L2) is used.
    * In the parent list view(L1) add the adapter.
    * Check the code [examples](https://github.com/pogo420/AndroidLearning/blob/main/app/src/main/java/com/example/androidlearning/WordsAdapter.java) for details.
